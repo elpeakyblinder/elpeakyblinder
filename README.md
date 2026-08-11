@@ -2,7 +2,7 @@
 
 Ingeniero en Gestión y Desarrollo de Software y desarrollador full stack en Morelia, México.
 
-Desarrollo productos de software de extremo a extremo: aplicaciones web y de escritorio, sistemas empresariales y soluciones a medida. Mis áreas de especialización incluyen la automatización empresarial y la integración de inteligencia artificial.
+Desarrollo productos de software de extremo a extremo: aplicaciones web, escritorio y móviles, sistemas empresariales y soluciones a medida. Mis áreas de especialización incluyen la automatización empresarial y la integración de inteligencia artificial.
 
 ## Tecnologías
 
