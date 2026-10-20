@@ -6,7 +6,7 @@ Desarrollo productos de software de extremo a extremo: aplicaciones web, escrito
 
 ## Tecnologías
 
-- **Lenguajes:** TypeScript, JavaScript, Python, PHP, Dart, Solidity y SQL
+- **Lenguajes:** TypeScript, JavaScript, Python, PHP, Dart, Rust y SQL
 - **Frameworks y librerías:** React, Next.js, Astro, FastAPI, Flutter, PyQt6, Tailwind CSS y SQLAlchemy
 - **Runtimes:** Node.js y Deno
 - **Bases de datos:** PostgreSQL, MySQL, SQLite, SQL Server y MongoDB
