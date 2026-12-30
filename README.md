@@ -11,6 +11,6 @@ Desarrollo productos de software de extremo a extremo: aplicaciones web, escrito
 - **Runtimes:** Node.js y Deno
 - **Bases de datos:** PostgreSQL, MySQL, SQLite, SQL Server y MongoDB
 - **Plataformas y herramientas:** Supabase, Azure, Docker, Git, Vercel y Cloudflare
-- **IA:** Gemini API, Azure Document Intelligence, LLMs y embeddings
+- **IA:** LLMs
 
 [Portafolio](https://guijosa.dev) · [LinkedIn](https://www.linkedin.com/in/carlos-guijosa) · [Correo](mailto:devcharlying@gmail.com)
